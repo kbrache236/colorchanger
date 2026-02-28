@@ -1,0 +1,28 @@
+body {
+    background-color: #f1f5f8;
+    flex-direction: column;
+    transition: all;
+    text-align: center;
+    padding: 15em;
+}
+
+h2 {
+    font-family: sans-serif;
+    color: rgb(97, 63, 86);
+}
+
+#btn {
+    color: rgb(97, 63, 86);
+    border-color: rgb(97, 63, 86);
+    background-color: whitesmoke;
+    font-family: sans-serif;
+    font-weight: bold;
+    width: 10em;
+    height: 7em;
+}
+
+#btn:hover {
+    background-color: mistyrose;
+    border-color: whitesmoke;
+    color: rgb(144, 0, 84);
+}
